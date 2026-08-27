@@ -1,0 +1,18 @@
+{
+    "name": "aicha/core",
+    "description": "Classes core reutilisables (Database, Routeur, etc.)",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Aicha\\Core\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "aicha-Dev-ZOOZ",
+            "email": "aissatou2212002@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
